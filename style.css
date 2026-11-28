@@ -2695,3 +2695,43 @@ html.light-theme .profile-tab:hover {
 html.light-theme .profile-tab.active {
   color: #111111;
 }
+
+/* ===== Stack tab ===== */
+
+#stack {
+  padding: 1rem 0 1.5rem;
+}
+
+.stack-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.stack-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.stack-item img {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  filter: brightness(0) invert(1);
+  opacity: 0.9;
+}
+
+html.light-theme .stack-item {
+  border-top-color: rgba(0, 0, 0, 0.1);
+  color: #111111;
+}
+
+html.light-theme .stack-item img {
+  filter: brightness(0);
+  opacity: 0.85;
+}
