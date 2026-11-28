@@ -76,6 +76,11 @@
       <span class="profile-stat-label">Likes</span>
     </div>
   </div>
+  <div class="profile-tabs" role="tablist">
+    <button class="profile-tab active" type="button" role="tab" data-tab="about" aria-selected="true">About</button>
+    <button class="profile-tab" type="button" role="tab" data-tab="projects" aria-selected="false">Projects</button>
+    <button class="profile-tab" type="button" role="tab" data-tab="thoughts" aria-selected="false">Thoughts</button>
+  </div>
   <div class="now-playing" id="nowPlaying">
   <div class="np-album">
     <img id="npAlbumArt" src="" alt="Album Art" />
@@ -91,8 +96,8 @@
 </div>
 </div>
 <div class="page-body">
-<p class="frag-line about-text">part <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"></circle><circle cx="12" cy="12" r="6.8"></circle><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M16.81 7.19L18.5 5.5M7.19 7.19L5.5 5.5M16.81 16.81l1.69 1.69M7.19 16.81L5.5 18.5"></path></svg>engineer</span>, part <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.5 8.5 0 1 1 9.8 4a6.8 6.8 0 0 0 10.2 10.2z"></path><path d="M17 2.5v4M15 4.5h4"></path><circle cx="21" cy="10" r="0.8" fill="currentColor"></circle></svg>daydreamer</span>, full-time <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="M15.5 15.5L21 21"></path><path d="M10.5 7.2v6.6M7.2 10.5h6.6"></path></svg>curious</span>. i have a thing for <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"></circle><ellipse cx="12" cy="12" rx="10" ry="3.4" transform="rotate(-25 12 12)"></ellipse><circle cx="20" cy="4.5" r="0.9" fill="currentColor"></circle><circle cx="4" cy="19.5" r="0.7" fill="currentColor"></circle></svg>space</span>, the <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="17.5" cy="5" r="2.3"></circle><path d="M2 11c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path><path d="M2 16c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path><path d="M2 21c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path></svg>ocean</span>, <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>music</span>, <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path></svg>minimalism</span> and oddly specific interests. i make things, break things, learn things and get distracted by entirely new things. life's too interesting to stick to one subject.</p>
-<section id="tech-stack" data-proxy-section data-proxy-label="Tech" data-proxy-kind="section">
+<p class="frag-line about-text" data-tab-panel="about">part <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.2"></circle><circle cx="12" cy="12" r="6.8"></circle><path d="M12 2.8v2.4M12 18.8v2.4M2.8 12h2.4M18.8 12h2.4M16.81 7.19L18.5 5.5M7.19 7.19L5.5 5.5M16.81 16.81l1.69 1.69M7.19 16.81L5.5 18.5"></path></svg>engineer</span>, part <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.5 8.5 0 1 1 9.8 4a6.8 6.8 0 0 0 10.2 10.2z"></path><path d="M17 2.5v4M15 4.5h4"></path><circle cx="21" cy="10" r="0.8" fill="currentColor"></circle></svg>daydreamer</span>, full-time <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.8"></circle><path d="M15.5 15.5L21 21"></path><path d="M10.5 7.2v6.6M7.2 10.5h6.6"></path></svg>curious</span>. i have a thing for <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.6"></circle><ellipse cx="12" cy="12" rx="10" ry="3.4" transform="rotate(-25 12 12)"></ellipse><circle cx="20" cy="4.5" r="0.9" fill="currentColor"></circle><circle cx="4" cy="19.5" r="0.7" fill="currentColor"></circle></svg>space</span>, the <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="17.5" cy="5" r="2.3"></circle><path d="M2 11c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path><path d="M2 16c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path><path d="M2 21c2-2 4-2 6 0s4 2 6 0 4-2 6 0"></path></svg>ocean</span>, <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18v-6a9 9 0 0 1 18 0v6"></path><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path><path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path></svg>music</span>, <span class="about-word"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"></path></svg>minimalism</span> and oddly specific interests. i make things, break things, learn things and get distracted by entirely new things. life's too interesting to stick to one subject.</p>
+<section id="tech-stack" data-tab-panel="about" data-proxy-section data-proxy-label="Tech" data-proxy-kind="section">
   <div class="tech-mask">
     <div class="tech-grid">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-plain.svg" alt="HTML5" />
@@ -116,7 +121,7 @@
     </div>
   </div>
 </section>
-<section id="projects" data-proxy-section>
+<section id="projects" data-tab-panel="projects" hidden data-proxy-section>
   <h2 class="section-title">Projects</h2>
   <div class="project-list">
     <a class="project-item" href="https://semmie-max.github.io/android/" target="_blank">
@@ -149,7 +154,7 @@
     </a>
   </div>
 </section>
-<section id="testimonials" data-proxy-section data-proxy-label="Testimonials" data-proxy-kind="subtitle">
+<section id="testimonials" data-tab-panel="thoughts" hidden data-proxy-section data-proxy-label="Testimonials" data-proxy-kind="subtitle">
   <div class="testimonial-box">
     <p class="testimonial-text" id="testiText"></p>
     <div class="testimonial-author" id="testiAuthor">
@@ -194,6 +199,22 @@
       <span class="settings-aa settings-aa-small">Aa</span>
       <input type="range" id="fontSizeSlider" min="0" max="4" step="1" value="2" aria-label="Font size">
       <span class="settings-aa settings-aa-large">Aa</span>
+    </div>
+
+    <p class="settings-label settings-label-gap">Accent colour</p>
+    <div class="settings-swatches" id="accentSwatches">
+      <button type="button" class="swatch swatch-default" data-accent="default" aria-label="Default"></button>
+      <button type="button" class="swatch swatch-pink" data-accent="pink" aria-label="Pink"></button>
+      <button type="button" class="swatch swatch-red" data-accent="red" aria-label="Red"></button>
+      <button type="button" class="swatch swatch-green" data-accent="green" aria-label="Green"></button>
+    </div>
+
+    <div class="settings-row">
+      <div>
+        <p class="settings-row-title">Reduce motion</p>
+        <p class="settings-row-sub">Turns off animations and typing effects</p>
+      </div>
+      <button type="button" class="settings-switch" id="reduceMotionSwitch" role="switch" aria-checked="false" aria-label="Reduce motion"><span></span></button>
     </div>
   </div>
 </div>

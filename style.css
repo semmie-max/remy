@@ -2629,3 +2629,69 @@ html.reduce-motion *::after {
   transition: none !important;
   scroll-behavior: auto !important;
 }
+
+/* ===== Profile tabs ===== */
+
+[data-tab-panel][hidden] {
+  display: none !important;
+}
+
+.profile-tabs {
+  display: flex;
+  width: 100%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  margin-bottom: 1rem;
+}
+
+.profile-tab {
+  flex: 1;
+  position: relative;
+  padding: 1rem 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #71767b;
+  transition: background 0.2s ease, color 0.2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.profile-tab:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.profile-tab.active {
+  color: #fff;
+  font-weight: 700;
+}
+
+.profile-tab::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 4px;
+  border-radius: 999px;
+  background: var(--accent);
+  transform: translateX(-50%);
+  transition: width 0.25s ease;
+}
+
+.profile-tab.active::after {
+  width: 56px;
+}
+
+html.light-theme .profile-tabs {
+  border-bottom-color: rgba(0, 0, 0, 0.1);
+}
+
+html.light-theme .profile-tab:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+html.light-theme .profile-tab.active {
+  color: #111111;
+}

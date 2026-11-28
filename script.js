@@ -1179,3 +1179,28 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 })();
+
+
+(function () {
+  const tabs = document.querySelectorAll('.profile-tab');
+  const panels = document.querySelectorAll('[data-tab-panel]');
+  if (!tabs.length) return;
+
+  function showTab(name) {
+    tabs.forEach((t) => {
+      const on = t.dataset.tab === name;
+      t.classList.toggle('active', on);
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    panels.forEach((p) => {
+      p.hidden = p.dataset.tabPanel !== name;
+    });
+    window.dispatchEvent(new Event('resize'));
+  }
+
+  tabs.forEach((t) => {
+    t.addEventListener('click', () => showTab(t.dataset.tab));
+  });
+
+  showTab('about');
+})();
